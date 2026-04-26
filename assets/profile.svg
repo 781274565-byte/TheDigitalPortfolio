@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-labelledby="title desc">
+  <title id="title">Profile illustration</title>
+  <desc id="desc">A simple portrait illustration for a student portfolio website.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7efe3"/>
+      <stop offset="100%" stop-color="#d9e7e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="560" rx="40" fill="url(#bg)"/>
+  <circle cx="240" cy="180" r="104" fill="#24343b"/>
+  <path d="M140 406c15-83 82-127 140-127s125 44 140 127v54H140z" fill="#1f7a78"/>
+  <circle cx="240" cy="176" r="82" fill="#f2cba9"/>
+  <path d="M170 165c5-48 37-90 93-90 54 0 91 32 101 85-19-8-39-12-62-12-55 0-92 18-132 44z" fill="#24343b"/>
+  <circle cx="210" cy="176" r="7" fill="#24343b"/>
+  <circle cx="274" cy="176" r="7" fill="#24343b"/>
+  <path d="M218 220c14 15 34 15 48 0" fill="none" stroke="#9b5c49" stroke-linecap="round" stroke-width="6"/>
+  <path d="M192 152c8-8 20-11 34-8" fill="none" stroke="#24343b" stroke-linecap="round" stroke-width="6"/>
+  <path d="M256 144c13-4 26-1 37 8" fill="none" stroke="#24343b" stroke-linecap="round" stroke-width="6"/>
+  <path d="M220 253h40c0 20-7 34-20 46-13-11-20-26-20-46z" fill="#e8b991"/>
+  <rect x="182" y="319" width="116" height="38" rx="12" fill="#f2cba9"/>
+</svg>
